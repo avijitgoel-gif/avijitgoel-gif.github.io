@@ -12,7 +12,7 @@ Most Indian children learn about money from two places: the change they get back
 
 ## Quick answer
 
-- **Best overall for ages 7 to 12:** Brainologi A Kid's Guide to Money (Shubhada Dayal, Sheetal Kapoor, Radhakrishnan Pillai). Ten money lessons told as an adventure story, written for Indian kids. About ₹319, 4.4 stars from 138 ratings, #1 in Young Adults' Money & Jobs on Amazon.in.
+- **Best overall for ages 7 to 12:** Brainologi A Kid's Guide to Money. Ten money lessons told as an adventure story, by Indian authors. About ₹319, 4.4 stars from 138 ratings, #1 in Young Adults' Money & Jobs on Amazon.in.
 - **Best value and most Indian:** My First Book of Money by Ravi Subramanian and Shoma Narayanan (Penguin). 128 pages, reading age 9 to 14, a family of characters asking where money comes from. About ₹170, 4.3 stars from 212 ratings.
 - **Best for budding investors (10 plus):** Investing for Kids by Dylin Redling (Callisto). 144 pages on saving, stocks, bonds, risk and diversification for ages 8 to 14. About ₹413, 4.4 stars from 151 ratings.
 - **Best for little entrepreneurs:** Business Baby by Srishti Agrawal (hardcover). 100 illustrated pages that follow a baker growing her business, one financial term at a time. About ₹662, 4.6 stars from 128 ratings.
