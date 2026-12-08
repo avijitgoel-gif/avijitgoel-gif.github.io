@@ -52,7 +52,7 @@ The rules changed on 1 April 2026, when the Income-tax Act, 2025 replaced the 19
 
 Under Section 282 of the Income-tax Act, 2025, a reassessment notice under Section 280 cannot be issued once 4 years and 3 months have passed from the end of the tax year. The window stretches to 6 years and 3 months only if the escaped income is, or is likely to be, ₹50 lakh or more. For tax year 2026-27, which ends on 31 March 2027, that works out to 30 June 2031 in a normal case and 30 June 2033 in a ₹50 lakh plus case.
 
-For older years under the 1961 Act, the Finance (No. 2) Act, 2024 cut the old ten year outer limit to five years and three months from the end of the assessment year, from 1 September 2024. The "keep everything for ten years" advice is out of date for new notices.
+The old ten year window was cut by the Finance (No. 2) Act, 2024, so "keep everything for ten years" is out of date.
 
 **A practical rule:** keep the ITR acknowledgement, Form 16, AIS and investment proofs for each year for at least seven years. If a year had a large transaction such as a property sale, keep its papers for the full 6 years and 3 months window and longer if any proceeding is open.
 
@@ -67,7 +67,7 @@ If you are registered under GST, Section 36 of the CGST Act requires records to 
 - **Pockets 1 to 12:** one per month of the current financial year (April to March) for salary slips, rent receipts, premium receipts and bills.
 - **Pocket 13:** the annual papers: Form 16, AIS printout, capital gains statement and the ITR acknowledgement.
 
-At year end, label it with the tax year and start a fresh one; a seven year archive at about ₹300 a folder costs about ₹2,100. If you are a shopkeeper, our [cash box with lock guide](/best-cash-box-with-lock-under-1500-in-india/) covers the other half of daily bookkeeping.
+At year end, label it with the tax year and start a fresh one; a seven year archive at about ₹300 a folder costs about ₹2,100. Shopkeepers can pair it with a [cash box with lock](/best-cash-box-with-lock-under-1500-in-india/).
 
 ### Does DigiLocker replace the paper?
 
@@ -99,7 +99,7 @@ At ₹277 this is the cheapest folder in our shortlist, and with 1K+ bought in t
 
 Amazon's Solimo folder has the most ratings here: 2,811 at 4.1 stars. It is listed as A4, uses virgin PP material, measures 38.9 x 26 x 3.8 cm and has a buckle closure and handle. It ranks #4 in the category at about ₹349.
 
-**Watch out:** it is ₹50 to ₹70 more than the SPS and Amazon Basics folders and shows only 50+ bought in the past month, and its rating is the lowest of the four.
+**Watch out:** it costs ₹50 to ₹70 more than the top two and has the lowest rating of the four.
 
 **Buy it if** you prefer a long rated listing and want a body long enough for most certificates.
 
@@ -127,7 +127,7 @@ A [home scanner](/best-scanner-for-home-use-under-10000-in-india/) turns the fol
 ## FAQ
 
 **Will an A4 document fit in a letter size expanding file?**
-Usually yes, but it sits higher. A4 is 297 mm tall and letter is about 279 mm, so A4 sticks up about 18 mm. Folders with a 33 cm body, such as the Amazon Basics and Neomate, take A4 but not legal or foolscap sheets.
+Usually yes, but A4 (297 mm) sticks up about 18 mm above letter (279 mm). Folders with a 33 cm body, such as the Amazon Basics and Neomate, take A4 but not legal or foolscap sheets.
 
 **How long should I keep my income tax papers in India?**
 For tax year 2026-27 onwards, Section 282 of the Income-tax Act, 2025 allows a reassessment notice up to 4 years and 3 months after the tax year ends, or 6 years and 3 months if escaped income is ₹50 lakh or more. Keeping each year's papers for about seven years covers both windows.
@@ -141,7 +141,7 @@ Documents issued into DigiLocker by the issuing authority can be accepted at par
 
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
-{"@type":"Question","name":"Will an A4 document fit in a letter size expanding file?","acceptedAnswer":{"@type":"Answer","text":"Usually yes, but it sits higher. A4 is 297 mm tall and letter is about 279 mm, so A4 sticks up about 18 mm. Folders with a 33 cm body, such as the Amazon Basics and Neomate, take A4 but not legal or foolscap sheets."}},
+{"@type":"Question","name":"Will an A4 document fit in a letter size expanding file?","acceptedAnswer":{"@type":"Answer","text":"Usually yes, but A4 (297 mm) sticks up about 18 mm above letter (279 mm). Folders with a 33 cm body, such as the Amazon Basics and Neomate, take A4 but not legal or foolscap sheets."}},
 {"@type":"Question","name":"How long should I keep my income tax papers in India?","acceptedAnswer":{"@type":"Answer","text":"For tax year 2026-27 onwards, Section 282 of the Income-tax Act, 2025 allows a reassessment notice up to 4 years and 3 months after the tax year ends, or 6 years and 3 months if escaped income is Rs 50 lakh or more. Keeping each year's papers for about seven years covers both windows."}},
 {"@type":"Question","name":"How long must a GST registered business keep its records?","acceptedAnswer":{"@type":"Answer","text":"Section 36 of the CGST Act requires records to be kept for 72 months from the due date of the annual return for that year. With the annual return due on 31 December after the financial year, FY 2025-26 records must be kept until 31 December 2032."}},
 {"@type":"Question","name":"Are DigiLocker documents valid instead of the paper original?","acceptedAnswer":{"@type":"Answer","text":"Documents issued into DigiLocker by the issuing authority can be accepted at par with physical documents under Rule 9A of the 2016 DigiLocker Rules. Files you upload yourself do not get that status."}}
