@@ -27,7 +27,7 @@ All figures are from the Amazon.in product pages on 10 December 2026. "Rank" is 
 
 | Holder | Size (listing) | Material (listing) | Closure | Fits owner's manual? | Amazon rating | Rank | Amazon price |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| LumiMokki (B09B7DMRG5) | Not stated | PU leather and vinyl PVC | Magnetic | Not stated (card and paper wallet) | 4.5 (10,132) | #1,681 Car & Motorbike | ₹229 |
+| LumiMokki (B09B7DMRG5) | 13 x 23.9 x 1 cm | PU leather and vinyl PVC | Magnetic | Not stated (13 cm wide) | 4.5 (10,132) | #1,681 Car & Motorbike | ₹229 |
 | TOURSUIT (B09WLTLBDT) | 5.0 x 9.4 x 0.4 in | Faux leather | Hidden magnetic | Not stated (12.7 cm wide) | 4.4 (7,233) | #2,810 Bags, Wallets and Luggage | ₹205 |
 | Amazon Basics (B0D77MTWMK) | 7.5 x 10 in | Faux leather | Snap (shut button) | Yes, main pocket | 4.1 (291) | #1,122 Bags, Wallets and Luggage | ₹429 |
 | DAHSHA (B082KHVMV2) | 25.5 x 12 cm | Canvas | Not stated | No, listing says big manuals will not fit | 4.2 (2,159) | #5,962 Car & Motorbike | ₹279 |
@@ -65,9 +65,9 @@ This is why we rank slim, cheap holders highest. You do not need a big leather c
 
 ### 1. LumiMokki car registration and insurance holder: best overall
 
-The LumiMokki holder has by far the biggest review base we found: 4.5 stars from 10,132 ratings, with 200+ bought in the past month, at about ₹229. The listing describes clear inner compartments with a large pocket for insurance papers and two smaller pockets, an inner magnetic closure, and an embossed PU leather and vinyl PVC cover. The product details field lists the material as polyvinyl chloride.
+The LumiMokki holder has by far the biggest review base we found: 4.5 stars from 10,132 ratings, with 200+ bought in the past month, at about ₹229. The listing describes clear inner compartments with a large pocket for insurance papers and two smaller pockets, an inner magnetic closure, and an embossed PU leather and vinyl PVC cover. The product details list it at 13 x 23.9 x 1 cm and 4.2 ounces (about 120 g), and give the material as polyvinyl chloride.
 
-**Watch out:** the page does not give dimensions, so it will not tell you in advance whether a folded A4 policy fits without a second fold. It is a paper and card wallet, not a manual case.
+**Watch out:** at 13 cm wide, an A4 policy needs folding into quarters. It is a paper and card wallet, not a manual case.
 
 **Buy it if** you want a proven, cheap glove box sleeve for RC copy, insurance, PUC and cards.
 
@@ -85,7 +85,7 @@ The TOURSUIT holder is the cheapest of our picks at about ₹205 and has the sec
 
 ### 3. Amazon Basics car document holder: best for the owner's manual
 
-If the manual and service booklet are what clutter your glove box, you need a larger case. The Amazon Basics holder is listed at 7.5 x 10 inch, with a main pocket for owner's manuals, service receipts and documents, card slots, a pen holder and a heavy duty snap fastener. It costs about ₹429, with 4.1 stars from 291 ratings and 200+ bought in the past month, and it ranks #1,122 in Bags, Wallets and Luggage, the best rank of our four.
+If the manual and service booklet are what clutter your glove box, you need a larger case. The Amazon Basics holder is listed at 7.5 x 10 inch, with a main pocket for owner's manuals, service receipts and documents, card slots, a pen holder and a heavy duty snap fastener. The details list it at 25 x 19.5 x 2 cm and 268 g, made in India. It costs about ₹429, with 4.1 stars from 291 ratings and 200+ bought in the past month, and it ranks #1,122 in Bags, Wallets and Luggage, the best rank of our four.
 
 **Watch out:** the review base is small next to the two wallets above, and 7.5 inch is about 19 cm, so measure a large SUV manual before you order.
 
