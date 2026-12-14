@@ -161,3 +161,7 @@ amazon-viboton-numeric-keypad: {label: "Check viboton 18 key USB numeric keypad 
 amazon-dfcromi-numeric-keypad: {label: "Check DFCROMI 18 key wired numeric keypad price on Amazon", url: "https://www.amazon.in/dp/B09C31KWXL?tag=rupeesmart01-21"}
 amazon-noox-wireless-number-pad: {label: "Check NOOX wireless number pad price on Amazon", url: "https://www.amazon.in/dp/B0D1V32LM3?tag=rupeesmart01-21"}
 amazon-logitech-k250-keyboard: {label: "Check Logitech K250 Bluetooth keyboard with numpad price on Amazon", url: "https://www.amazon.in/dp/B0FJQWRBVH?tag=rupeesmart01-21"}
+amazon-dell-se2726d-monitor: {label: "Check Dell SE2726D 27 inch QHD monitor price on Amazon", url: "https://www.amazon.in/dp/B0GW8PLMZM?tag=rupeesmart01-21"}
+amazon-lg-27u631a-monitor: {label: "Check LG 27U631A 27 inch QHD USB-C monitor price on Amazon", url: "https://www.amazon.in/dp/B0F5HNQ3N1?tag=rupeesmart01-21"}
+amazon-dell-s2425hsm-monitor: {label: "Check Dell S2425HSM 24 inch height adjustable monitor price on Amazon", url: "https://www.amazon.in/dp/B0FQ5F2QSQ?tag=rupeesmart01-21"}
+amazon-acer-ek240y-p6-monitor: {label: "Check Acer EK240Y P6 24 inch monitor price on Amazon", url: "https://www.amazon.in/dp/B0FFD2YSBY?tag=rupeesmart01-21"}
