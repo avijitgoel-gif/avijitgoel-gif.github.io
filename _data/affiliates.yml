@@ -165,3 +165,7 @@ amazon-dell-se2726d-monitor: {label: "Check Dell SE2726D 27 inch QHD monitor pri
 amazon-lg-27u631a-monitor: {label: "Check LG 27U631A 27 inch QHD USB-C monitor price on Amazon", url: "https://www.amazon.in/dp/B0F5HNQ3N1?tag=rupeesmart01-21"}
 amazon-dell-s2425hsm-monitor: {label: "Check Dell S2425HSM 24 inch height adjustable monitor price on Amazon", url: "https://www.amazon.in/dp/B0FQ5F2QSQ?tag=rupeesmart01-21"}
 amazon-acer-ek240y-p6-monitor: {label: "Check Acer EK240Y P6 24 inch monitor price on Amazon", url: "https://www.amazon.in/dp/B0FFD2YSBY?tag=rupeesmart01-21"}
+amazon-basics-single-monitor-arm: {label: "Check Amazon Basics single monitor arm price on Amazon", url: "https://www.amazon.in/dp/B07DHK5DHN?tag=rupeesmart01-21"}
+amazon-wali-gsmp001-monitor-arm: {label: "Check WALI GSMP001 gas spring monitor arm price on Amazon", url: "https://www.amazon.in/dp/B08NSSH7NH?tag=rupeesmart01-21"}
+amazon-mountup-mu0004-monitor-arm: {label: "Check MOUNTUP MU0004 gas spring monitor arm price on Amazon", url: "https://www.amazon.in/dp/B07Z7ZGHD5?tag=rupeesmart01-21"}
+amazon-striff-monitor-arm: {label: "Check STRIFF gas spring monitor arm price on Amazon", url: "https://www.amazon.in/dp/B0G34F4VH6?tag=rupeesmart01-21"}
