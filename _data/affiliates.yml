@@ -169,3 +169,7 @@ amazon-basics-single-monitor-arm: {label: "Check Amazon Basics single monitor ar
 amazon-wali-gsmp001-monitor-arm: {label: "Check WALI GSMP001 gas spring monitor arm price on Amazon", url: "https://www.amazon.in/dp/B08NSSH7NH?tag=rupeesmart01-21"}
 amazon-mountup-mu0004-monitor-arm: {label: "Check MOUNTUP MU0004 gas spring monitor arm price on Amazon", url: "https://www.amazon.in/dp/B07Z7ZGHD5?tag=rupeesmart01-21"}
 amazon-striff-monitor-arm: {label: "Check STRIFF gas spring monitor arm price on Amazon", url: "https://www.amazon.in/dp/B0G34F4VH6?tag=rupeesmart01-21"}
+amazon-quntis-40cm-monitor-light-bar: {label: "Check Quntis 40 cm monitor light bar price on Amazon", url: "https://www.amazon.in/dp/B0GJHXN7LJ?tag=rupeesmart01-21"}
+amazon-techzere-monitor-light-bar: {label: "Check Techzere 13 inch monitor light bar price on Amazon", url: "https://www.amazon.in/dp/B0BLHHK2YW?tag=rupeesmart01-21"}
+amazon-kaca-monitor-light-bar: {label: "Check KACA 13 inch monitor light bar price on Amazon", url: "https://www.amazon.in/dp/B0DP4MRQXG?tag=rupeesmart01-21"}
+amazon-fulminare-clamp-desk-lamp: {label: "Check Fulminare clamp LED desk lamp price on Amazon", url: "https://www.amazon.in/dp/B0H951JX2K?tag=rupeesmart01-21"}
