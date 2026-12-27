@@ -21,8 +21,6 @@ We checked live Amazon.in listings on 27 December 2026 and picked four glucomete
 - **Best for memory and features:** Dr Trust Fully Automatic Blood Sugar Testing Glucometer with 10 strips (ASIN B0D66VGNST). Rs 899 (MRP Rs 1,200), 4.3 stars from 8,340 ratings, 1,000-result memory, smiley indicator, 1 Year Standard Warranty.
 - **Best warranty:** Accu-Chek Active Blood Glucose Glucometer Kit with 10 strips (ASIN B01GO0HBF6). Rs 995 (MRP Rs 1,199), 4.2 stars from 21,790 ratings, 500-result memory, 7 to 90 day averages, 5 Year Manufacturer Warranty.
 
-{% assign a = site.data.affiliates["amazon-morepen-bg03-gluco-one"] %}<p class="cta"><a href="{{ a.url }}" rel="sponsored nofollow noopener" target="_blank"><strong>{{ a.label }} &rarr;</strong></a></p>
-
 ## Comparison table: best glucometers under Rs 1,500 in India
 
 All figures were verified on live Amazon.in product pages on 27 December 2026.
